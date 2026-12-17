@@ -1,0 +1,45 @@
+[paths]
+checkpoint_dir = "weights/checkpoints"
+
+[model]
+name = "Vim-Tiny"
+backbone = "vim_tiny"
+embed_dim = 192
+stride = 16
+head_type = "CENTER"
+head_channels = 128
+drop_path_rate = 0.1
+checkpoint = "vim-tiny_s2t_ep036_iou80p81_bs32.pth"
+
+[tracker]
+template_size = 128
+template_factor = 2.0
+search_size = 256
+search_factor = 4.0
+mean = [0.485, 0.456, 0.406]
+std = [0.229, 0.224, 0.225]
+clip_margin = 10
+
+[mamba_sensor]
+enabled = true
+ema_alpha = 0.05
+warmup_frames = 10
+dt_anomaly_thresh = 2.3
+
+[tracker.adaptive_skip]
+enabled = false
+max_skip = 1
+min_stable_frames = 5
+skip_score_thresh = 0.72
+max_innovation_ratio = 0.15
+
+[tracker.occlusion_guard]
+enabled = true
+occ_score_thresh = 0.42
+soft_occ_score_thresh = 0.58
+recover_score_thresh = 0.60
+recover_confirm_frames = 2
+reset_velocity_on_recover = true
+velocity_damping = 0.88
+max_coast_frames = 30
+search_scale_steps = [4.0, 5.5, 6.5]
