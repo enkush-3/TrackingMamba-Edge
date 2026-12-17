@@ -1,0 +1,63 @@
+[paths]
+data_dir = "../datasets"
+logs_dir = "logs"
+
+[logging]
+enabled = true
+timezone = "Asia/Ulaanbaatar"
+log_level = "INFO"
+
+[teacher]
+config = "configs/vim_small.toml"
+checkpoint = "weights/pretrained/TrackingMamba_ep0297.pth.tar"
+freeze = true
+
+[student]
+config = "configs/vim_tiny.toml"
+pretrained_backbone = "weights/pretrained/vim_t_midclstok_ft_78p3acc.pth"
+head_channels = 128
+
+[data]
+train_manifest = "data/manifests/train_person.json"
+val_manifest = "data/manifests/val_person.json"
+samples_per_epoch = 10000
+val_samples = 2000
+max_frame_gap = 90
+occlusion_sample_weight = 2.5
+num_workers = 6
+template_jitter = 0.05
+search_jitter = 0.40
+search_scale_jitter = 0.30
+color_jitter = 0.20
+horizontal_flip = 0.5
+
+[train]
+device = "auto"
+precision = "auto"
+batch_size = 32
+grad_accum_steps = 2
+total_epochs = 35
+head_warmup_epochs = 3
+unfreeze_last_n_blocks = "all"
+grad_clip_norm = 0.5
+save_every_n_epochs = 1
+keep_top_k_checkpoints = 5
+seed = 42
+checkpoint_output_dir = "output/checkpoints/s2t"
+
+[optimizer]
+name = "adamw"
+head_lr = 0.0004
+backbone_lr = 0.00008
+weight_decay = 0.0001
+scheduler = "cosine"
+min_lr_ratio = 0.01
+
+[loss]
+focal_weight = 1.0
+l1_weight = 5.0
+giou_weight = 2.0
+kd_score_weight = 1.0
+kd_box_weight = 1.0
+kd_feat_weight = 1.0
+kd_temperature = 2.0
