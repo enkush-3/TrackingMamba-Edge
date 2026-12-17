@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="366" viewBox="0 0 960 366" role="img" aria-labelledby="title description">
+<title id="title">Vim-Tiny validation IoU</title>
+<desc id="description">Mean intersection over union on validation pairs during distillation. The best checkpoint reached 80.81% at epoch 36 of 40.</desc>
+<rect width="960" height="366" rx="12" fill="#FCFDFE"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="32" y="41" font-size="25" font-weight="bold" fill="#173457" text-anchor="start">Vim-Tiny validation IoU</text>
+<text x="33" y="68" font-size="16" font-weight="normal" fill="#4F6279" text-anchor="start">Small-to-Tiny distillation   /   RTX 5060   /   3,000 validation pairs per epoch</text>
+<path d="M83 305 L923.45 305" fill="none" stroke="#DCE4EB" stroke-width="1"/>
+<text x="69" y="310" font-size="15" font-weight="normal" fill="#4F6279" text-anchor="end">40%</text>
+<path d="M83 256.5 L923.45 256.5" fill="none" stroke="#DCE4EB" stroke-width="1"/>
+<text x="69" y="261.5" font-size="15" font-weight="normal" fill="#4F6279" text-anchor="end">50%</text>
+<path d="M83 208 L923.45 208" fill="none" stroke="#DCE4EB" stroke-width="1"/>
+<text x="69" y="213" font-size="15" font-weight="normal" fill="#4F6279" text-anchor="end">60%</text>
+<path d="M83 159.5 L923.45 159.5" fill="none" stroke="#DCE4EB" stroke-width="1"/>
+<text x="69" y="164.5" font-size="15" font-weight="normal" fill="#4F6279" text-anchor="end">70%</text>
+<path d="M83 111 L923.45 111" fill="none" stroke="#DCE4EB" stroke-width="1"/>
+<text x="69" y="116" font-size="15" font-weight="normal" fill="#4F6279" text-anchor="end">80%</text>
+<text x="83" y="330" font-size="15" font-weight="normal" fill="#4F6279" text-anchor="middle">1</text>
+<text x="169.2" y="330" font-size="15" font-weight="normal" fill="#4F6279" text-anchor="middle">5</text>
+<text x="276.95" y="330" font-size="15" font-weight="normal" fill="#4F6279" text-anchor="middle">10</text>
+<text x="384.7" y="330" font-size="15" font-weight="normal" fill="#4F6279" text-anchor="middle">15</text>
+<text x="492.45" y="330" font-size="15" font-weight="normal" fill="#4F6279" text-anchor="middle">20</text>
+<text x="600.2" y="330" font-size="15" font-weight="normal" fill="#4F6279" text-anchor="middle">25</text>
+<text x="707.95" y="330" font-size="15" font-weight="normal" fill="#4F6279" text-anchor="middle">30</text>
+<text x="815.7" y="330" font-size="15" font-weight="normal" fill="#4F6279" text-anchor="middle">35</text>
+<text x="923.45" y="330" font-size="15" font-weight="normal" fill="#4F6279" text-anchor="middle">40</text>
+<text x="503" y="354" font-size="15" font-weight="bold" fill="#4F6279" text-anchor="middle">Epoch</text>
+<polygon points="83,305 83.00,277.16 104.55,245.44 126.10,239.19 147.65,159.65 169.20,152.27 190.75,146.36 212.30,144.17 233.85,141.51 255.40,135.10 276.95,133.12 298.50,131.08 320.05,125.84 341.60,123.17 363.15,123.76 384.70,123.85 406.25,119.44 427.80,121.33 449.35,116.97 470.90,119.68 492.45,116.92 514.00,117.21 535.55,112.36 557.10,112.70 578.65,113.04 600.20,113.62 621.75,114.10 643.30,111.39 664.85,110.27 686.40,108.14 707.95,110.27 729.50,109.40 751.05,109.16 772.60,108.72 794.15,109.06 815.70,107.70 837.25,107.07 858.80,107.22 880.35,107.31 901.90,107.60 923.45,107.41 923.45,305" fill="#007868" opacity=".07"/>
+<path d="M147.65 100 L147.65 305" fill="none" stroke="#4F6279" stroke-width="1.5" stroke-dasharray="4 5"/>
+<text x="159.65" y="284" font-size="16" font-weight="bold" fill="#173457" text-anchor="start">Backbone unfrozen at epoch 4</text>
+<polyline points="83.00,277.16 104.55,245.44 126.10,239.19 147.65,159.65 169.20,152.27 190.75,146.36 212.30,144.17 233.85,141.51 255.40,135.10 276.95,133.12 298.50,131.08 320.05,125.84 341.60,123.17 363.15,123.76 384.70,123.85 406.25,119.44 427.80,121.33 449.35,116.97 470.90,119.68 492.45,116.92 514.00,117.21 535.55,112.36 557.10,112.70 578.65,113.04 600.20,113.62 621.75,114.10 643.30,111.39 664.85,110.27 686.40,108.14 707.95,110.27 729.50,109.40 751.05,109.16 772.60,108.72 794.15,109.06 815.70,107.70 837.25,107.07 858.80,107.22 880.35,107.31 901.90,107.60 923.45,107.41" fill="none" stroke="#007868" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="83.00" cy="277.16" r="2.7" fill="#007868"/>
+<circle cx="104.55" cy="245.44" r="2.7" fill="#007868"/>
+<circle cx="126.10" cy="239.19" r="2.7" fill="#007868"/>
+<circle cx="147.65" cy="159.65" r="2.7" fill="#007868"/>
+<circle cx="169.20" cy="152.27" r="2.7" fill="#007868"/>
+<circle cx="190.75" cy="146.36" r="2.7" fill="#007868"/>
+<circle cx="212.30" cy="144.17" r="2.7" fill="#007868"/>
+<circle cx="233.85" cy="141.51" r="2.7" fill="#007868"/>
+<circle cx="255.40" cy="135.10" r="2.7" fill="#007868"/>
+<circle cx="276.95" cy="133.12" r="2.7" fill="#007868"/>
+<circle cx="298.50" cy="131.08" r="2.7" fill="#007868"/>
+<circle cx="320.05" cy="125.84" r="2.7" fill="#007868"/>
+<circle cx="341.60" cy="123.17" r="2.7" fill="#007868"/>
+<circle cx="363.15" cy="123.76" r="2.7" fill="#007868"/>
+<circle cx="384.70" cy="123.85" r="2.7" fill="#007868"/>
+<circle cx="406.25" cy="119.44" r="2.7" fill="#007868"/>
+<circle cx="427.80" cy="121.33" r="2.7" fill="#007868"/>
+<circle cx="449.35" cy="116.97" r="2.7" fill="#007868"/>
+<circle cx="470.90" cy="119.68" r="2.7" fill="#007868"/>
+<circle cx="492.45" cy="116.92" r="2.7" fill="#007868"/>
+<circle cx="514.00" cy="117.21" r="2.7" fill="#007868"/>
+<circle cx="535.55" cy="112.36" r="2.7" fill="#007868"/>
+<circle cx="557.10" cy="112.70" r="2.7" fill="#007868"/>
+<circle cx="578.65" cy="113.04" r="2.7" fill="#007868"/>
+<circle cx="600.20" cy="113.62" r="2.7" fill="#007868"/>
+<circle cx="621.75" cy="114.10" r="2.7" fill="#007868"/>
+<circle cx="643.30" cy="111.39" r="2.7" fill="#007868"/>
+<circle cx="664.85" cy="110.27" r="2.7" fill="#007868"/>
+<circle cx="686.40" cy="108.14" r="2.7" fill="#007868"/>
+<circle cx="707.95" cy="110.27" r="2.7" fill="#007868"/>
+<circle cx="729.50" cy="109.40" r="2.7" fill="#007868"/>
+<circle cx="751.05" cy="109.16" r="2.7" fill="#007868"/>
+<circle cx="772.60" cy="108.72" r="2.7" fill="#007868"/>
+<circle cx="794.15" cy="109.06" r="2.7" fill="#007868"/>
+<circle cx="815.70" cy="107.70" r="2.7" fill="#007868"/>
+<circle cx="837.25" cy="107.07" r="2.7" fill="#007868"/>
+<circle cx="858.80" cy="107.22" r="2.7" fill="#007868"/>
+<circle cx="880.35" cy="107.31" r="2.7" fill="#007868"/>
+<circle cx="901.90" cy="107.60" r="2.7" fill="#007868"/>
+<circle cx="923.45" cy="107.41" r="2.7" fill="#007868"/>
+<path d="M837.25 107.072 L837.25 159" fill="none" stroke="#A54D12" stroke-width="1.5" stroke-dasharray="4 4"/>
+<circle cx="837.25" cy="107.07" r="6.5" fill="#A54D12" stroke="white" stroke-width="2"/>
+<text x="840.25" y="183" font-size="16" font-weight="normal" fill="#4F6279" text-anchor="end">Best checkpoint</text>
+<text x="840.25" y="211" font-size="21" font-weight="bold" fill="#A54D12" text-anchor="end">80.81% at epoch 36</text>
+</g>
+</svg>
