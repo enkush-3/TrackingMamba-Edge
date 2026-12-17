@@ -1,0 +1,30 @@
+[paths]
+data_dir = "../datasets"
+output_manifest_dir = "data/manifests"
+logs_dir = "logs"
+
+[logging]
+enabled = true
+timezone = "Asia/Ulaanbaatar"
+log_level = "INFO"
+
+[datasets]
+train_val_sources = ["mot17", "mot20", "got10k"]
+test_sources = ["lasot_person"]
+raw_subdir = "raw"
+
+[filter]
+min_visibility = 0.15
+max_visibility = 1.0
+min_box_w = 16.0
+min_box_h = 24.0
+min_box_area_ratio = 0.0005
+min_seq_len = 15
+
+[split]
+val_split_ratio = 0.20
+seed = 42
+
+[occlusion_buckets]
+clean_min_vis = 0.70
+partial_min_vis = 0.30
