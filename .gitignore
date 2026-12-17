@@ -1,0 +1,18 @@
+# These generated manifests are present locally; recreate them with prepare.sh.
+/data/manifests/train_person.json
+/data/manifests/val_person.json
+/data/manifests/test_person.json
+
+# Local experiment artifacts
+/logs/
+
+# Keep only the trained Tiny checkpoint; omit the two local pretrained weights.
+/weights/pretrained/TrackingMamba_ep0297.pth.tar
+/weights/pretrained/vim_t_midclstok_ft_78p3acc.pth
+
+# Python cache files currently generated inside tracking/.
+__pycache__/
+*.py[cod]
+
+# Local modernization tool runtime currently present under .github/.
+/.github/modernize/.runtime/
