@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="390" viewBox="0 0 960 390" role="img" aria-labelledby="title description">
+<title id="title">End-to-end tracking speed</title>
+<desc id="description">Vim-Tiny runs at a three-run median of 49.5 FPS headless, 46.0 FPS with overlays and recording, and 31.5 FPS with a live display. Vim-Small runs at 17.9, 17.5 and 15.4 FPS respectively.</desc>
+<rect width="960" height="390" rx="12" fill="#FCFDFE"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="32" y="41" font-size="25" font-weight="bold" fill="#173457" text-anchor="start">End-to-end tracking speed</text>
+<text x="33" y="68" font-size="16" font-weight="normal" fill="#4F6279" text-anchor="start">GeForce MX450   /   FP32   /   563 measured frames   /   Tiny: 3-run median   /   No frame skipping</text>
+<rect x="656" y="28" width="15.00" height="15" rx="3" fill="#173457"/>
+<text x="679" y="42" font-size="17" font-weight="bold" fill="#173457" text-anchor="start">Vim-Small</text>
+<rect x="812" y="28" width="15.00" height="15" rx="3" fill="#007868"/>
+<text x="835" y="42" font-size="17" font-weight="bold" fill="#007868" text-anchor="start">Vim-Tiny</text>
+<path d="M206 112 L206 343" fill="none" stroke="#DCE4EB" stroke-width="1"/>
+<text x="206" y="369" font-size="15" font-weight="normal" fill="#4F6279" text-anchor="middle">0</text>
+<path d="M338 112 L338 343" fill="none" stroke="#DCE4EB" stroke-width="1"/>
+<text x="338" y="369" font-size="15" font-weight="normal" fill="#4F6279" text-anchor="middle">10</text>
+<path d="M470 112 L470 343" fill="none" stroke="#DCE4EB" stroke-width="1"/>
+<text x="470" y="369" font-size="15" font-weight="normal" fill="#4F6279" text-anchor="middle">20</text>
+<path d="M602 112 L602 343" fill="none" stroke="#DCE4EB" stroke-width="1"/>
+<text x="602" y="369" font-size="15" font-weight="normal" fill="#4F6279" text-anchor="middle">30</text>
+<path d="M734 112 L734 343" fill="none" stroke="#DCE4EB" stroke-width="1"/>
+<text x="734" y="369" font-size="15" font-weight="normal" fill="#4F6279" text-anchor="middle">40</text>
+<path d="M866 112 L866 343" fill="none" stroke="#DCE4EB" stroke-width="1"/>
+<text x="866" y="369" font-size="15" font-weight="normal" fill="#4F6279" text-anchor="middle">50</text>
+<text x="930" y="369" font-size="15" font-weight="bold" fill="#4F6279" text-anchor="end">FPS</text>
+<text x="602" y="101" font-size="15" font-weight="bold" fill="#A54D12" text-anchor="middle">30 FPS target</text>
+<text x="32" y="151" font-size="18" font-weight="bold" fill="#173457" text-anchor="start">Headless</text>
+<rect x="206" y="121" width="236.73" height="21" rx="3" fill="#173457"/>
+<text x="452.729" y="138" font-size="17" font-weight="bold" fill="#173457" text-anchor="start">17.9</text>
+<rect x="206" y="148" width="653.40" height="21" rx="3" fill="#007868"/>
+<text x="869.40" y="165" font-size="17" font-weight="bold" fill="#007868" text-anchor="start">49.5</text>
+<text x="32" y="233" font-size="18" font-weight="bold" fill="#173457" text-anchor="start">HUD + save</text>
+<rect x="206" y="203" width="231.59" height="21" rx="3" fill="#173457"/>
+<text x="447.587" y="220" font-size="17" font-weight="bold" fill="#173457" text-anchor="start">17.5</text>
+<rect x="206" y="230" width="606.62" height="21" rx="3" fill="#007868"/>
+<text x="822.623" y="247" font-size="17" font-weight="bold" fill="#007868" text-anchor="start">46.0</text>
+<text x="32" y="315" font-size="18" font-weight="bold" fill="#173457" text-anchor="start">Live display</text>
+<rect x="206" y="285" width="203.08" height="21" rx="3" fill="#173457"/>
+<text x="419.075" y="302" font-size="17" font-weight="bold" fill="#173457" text-anchor="start">15.4</text>
+<rect x="206" y="312" width="415.46" height="21" rx="3" fill="#007868"/>
+<text x="631.459" y="329" font-size="17" font-weight="bold" fill="#007868" text-anchor="start">31.5</text>
+<path d="M602 110 L602 343" fill="none" stroke="#A54D12" stroke-width="1.7" stroke-dasharray="5 6"/>
+</g>
+</svg>
