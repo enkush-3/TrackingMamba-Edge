@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trackingmamba"
+version = "1.0.0"
+description = "Modular single-object tracking, motion estimation and occlusion recovery"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+]
+
+[project.optional-dependencies]
+tracking = [
+    "torch>=2.1", "torchvision", "einops", "timm", "opencv-python",
+    "causal-conv1d", "mamba-ssm",
+]
+training = ["trackingmamba[tracking]"]
+analysis = ["pandas", "matplotlib", "seaborn", "opencv-python"]
+plots = ["trackingmamba[analysis]"]
+all = ["trackingmamba[training,analysis]"]
+
+[tool.setuptools]
+packages = [
+    "trackingmamba", "trackingmamba.config", "trackingmamba.config.defaults",
+    "trackingmamba.data", "trackingmamba.evaluation", "trackingmamba.inference",
+    "trackingmamba.exp", "trackingmamba.exp.acceleration", "trackingmamba.exp.motion",
+    "trackingmamba.exp.occlusion", "trackingmamba.exp.distillation",
+    "trackingmamba.models",
+    "trackingmamba.processing", "trackingmamba.tracker", "trackingmamba.training",
+    "trackingmamba.utils",
+]
+
+# Ship the same five TOML files used in the checkout, without packaging local weights.
+[tool.setuptools.package-dir]
+"trackingmamba.config.defaults" = "configs"
+
+[tool.setuptools.package-data]
+"trackingmamba.config.defaults" = ["*.toml"]
