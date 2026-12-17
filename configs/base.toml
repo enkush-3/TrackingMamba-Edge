@@ -1,0 +1,49 @@
+[paths]
+checkpoint_dir = "weights/pretrained"
+output_dir = "output/tracking_results"
+logs_dir = "logs"
+data_dir = "../datasets"
+
+[logging]
+enabled = true
+timezone = "Asia/Ulaanbaatar"
+log_frames_mode = "all"     # "all" | "events_only" | "none"
+
+[runtime]
+device = "auto"
+precision = "auto"          # "auto" | "fp32" | "fp16" | "bf16"
+use_cuda_graph = true
+use_z_cache = true
+use_async_io = true
+input_color_format = "bgr"  # "bgr" | "rgb"
+log_level = "INFO"
+
+[benchmark]
+warmup_frames = 20
+
+[hud]
+enabled = true
+
+[mamba_sensor]
+enabled = true              # Monitor changes in the Mamba time step (delta_t)
+ema_alpha = 0.05
+warmup_frames = 10
+dt_anomaly_thresh = 2.3
+
+[tracker.adaptive_skip]
+enabled = false             # Use Kalman predictions to skip frames when tracking is stable
+max_skip = 1
+min_stable_frames = 5
+skip_score_thresh = 0.72
+max_innovation_ratio = 0.15
+
+[tracker.occlusion_guard]
+enabled = true              # Expand the search region while the target is occluded
+occ_score_thresh = 0.42
+soft_occ_score_thresh = 0.58
+recover_score_thresh = 0.60
+recover_confirm_frames = 2
+reset_velocity_on_recover = true
+velocity_damping = 0.88
+max_coast_frames = 30
+search_scale_steps = [4.0, 5.5, 6.5]
